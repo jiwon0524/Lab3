@@ -1,0 +1,16 @@
+================================
+Lab3 GUI Messenger File Transfer
+================================
+
+Sender: User1
+Receiver: User2
+
+Operating Systems Programming
+
+TCP Socket
+Multi-thread
+GTK GUI
+File Transfer
+
+File transfer test completed.
+================================
