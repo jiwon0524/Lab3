@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab3 HTTP Web Server</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+            max-width: 850px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        header {
+            background: #17365d;
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+        section {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #00000015;
+        }
+        input {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            width: 60%;
+        }
+        button {
+            background: #17365d;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .status {
+            color: #15803d;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Lab3 HTTP Web Server</h1>
+    <p>Linux Socket & CGI Programming</p>
+</header>
+
+<section>
+    <h2>Server Status</h2>
+    <p class="status">Server is running</p>
+    <p>Protocol: HTTP/1.1</p>
+    <p>Address: 127.0.0.1:8081</p>
+    <p>Supported Methods: GET, POST</p>
+</section>
+
+<section>
+    <h2>GET Method Test</h2>
+    <form action="/cgi-bin/hello" method="GET">
+        <input type="text" name="name"
+               placeholder="Enter your name" required>
+        <button type="submit">Send GET</button>
+    </form>
+</section>
+
+<section>
+    <h2>POST Method Test</h2>
+    <form action="/cgi-bin/hello" method="POST">
+        <input type="text" name="name"
+               placeholder="Enter your name" required>
+        <button type="submit">Send POST</button>
+    </form>
+</section>
+
+<section>
+    <h2>HTTP Error Test</h2>
+    <a href="/notfound.html">404 Not Found Test</a>
+</section>
+
+<footer>
+    Operating Systems - Lab3
+</footer>
+
+</body>
+</html>
