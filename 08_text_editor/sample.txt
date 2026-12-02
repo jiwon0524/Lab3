@@ -1,0 +1,19 @@
+========================================
+     Operating Systems - Lab3
+========================================
+
+GTK File Editor Test
+
+1. Thread Programming
+2. Thread Synchronization
+3. Producer-Consumer Problem
+4. TCP Socket Programming
+5. Multi-Client Chat
+6. HTTP GET, POST and CGI
+7. GTK GUI Programming
+8. GTK Text Editor
+
+This document is used to verify
+file opening, editing and saving.
+
+========================================
